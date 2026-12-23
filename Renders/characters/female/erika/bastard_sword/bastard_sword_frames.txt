@@ -1,0 +1,45 @@
+bastard_sword animation frames:
+bastard_sword_attack_down: 9, 12, 15, 17, 22, 24, 26, 39, 44, 48, 58, 65
+bastard_sword_attack_left: 3, 5, 8, 14, 17, 19, 24, 29, 34, 42
+bastard_sword_attack_motion_left: 4, 8, 12, 16, 20, 23, 27, 30, 33, 36, 40, 45, 50
+bastard_sword_attack_motion_right: 6, 10, 12, 14, 17, 20, 23, 26, 29, 32, 36, 40, 45
+bastard_sword_attack_motion_thrust: 4, 6, 9, 14, 16, 18, 20, 22, 26, 30, 35, 40, 45
+bastard_sword_attack_right: 5, 8, 10, 14, 16, 20, 23, 26, 32, 36, 41, 50
+
+bastard_sword_block: 1, 31, 61, 91
+bastard_sword_block_end: 5, 6, 7, 9
+bastard_sword_block_impact: 4, 8, 10
+bastard_sword_block_start: 2, 3, 4, 5
+bastard_sword_dodge: 4, 6, 9, 11, 13, 15, 17, 19, 21, 23, 27, 30, 34
+bastard_sword_idle: 1, 7, 15, 20, 25, 30, 40
+bastard_sword_run: 1, 3, 5, 9, 11, 14, 18, 20, 22
+bastard_sword_stagger_head: 4, 8, 12, 16
+bastard_sword_stagger_left: 6, 10, 14, 18
+bastard_sword_stagger_right: 6, 10, 14, 18
+bastard_sword_walk: 2, 4, 7, 10, 13, 15, 18, 21, 24, 28, 30
+bastard_sword_equip: 1, 4, 6, 8, 11, 16, 21, 26, 30
+bastard_sword_stow: 30, 26, 21, 16, 11, 8, 6, 4, 1
+
+bastard_sword_attack_left_up: 4, 7, 9, 12, 19, 23, 28, 33, 39, 44, 54
+bastard_sword_attack_right_up: 5, 7, 9, 11, 13, 15, 18, 25, 28, 32, 36, 42, 48
+bastard_sword_attack_motion_left_up: 5, 8, 11, 13, 16, 18, 21, 24, 28, 33, 38, 43, 48, 53
+bastard_sword_attack_motion_right_up: 5, 8, 11, 13, 16, 19, 21, 22, 24, 25, 29, 32, 37, 45
+
+Godot frames:
+bastard_sword_attack_down: 10 fps
+bastard_sword_attack_left: 10 fps
+bastard_sword_attack_motion_left: 10 fps
+bastard_sword_attack_motion_right: 10 fps 
+bastard_sword_attack_motion_thrust: 10 fps
+bastard_sword_attack_right: 10 fps
+bastard_sword_block: 3 fps
+bastard_sword_block_end: 16 fps
+bastard_sword_block_impact: 6 fps
+bastard_sword_block_start: 16 fps
+bastard_sword_dodge: 12 fps
+bastard_sword_idle: 5 fps
+bastard_sword_run: 11 fps
+bastard_sword_stagger: 8 fps
+bastard_sword_walk: 10 fps
+bastard_sword_equip: 10 fps
+bastard_sword_stow: 10 fps
