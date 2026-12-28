@@ -11,7 +11,7 @@ bastard_sword_block_end: 5, 6, 7, 9
 bastard_sword_block_impact: 4, 8, 10
 bastard_sword_block_start: 2, 3, 4, 5
 bastard_sword_dodge: 4, 6, 9, 11, 13, 15, 17, 19, 21, 23, 27, 30, 34
-bastard_sword_idle: 1, 7, 15, 20, 25, 30, 40
+bastard_sword_idle: 1, 5, 10, 15, 20, 25, 30, 35, 40, 44
 bastard_sword_run: 1, 3, 5, 9, 11, 14, 18, 20, 22
 bastard_sword_stagger_head: 4, 8, 12, 16
 bastard_sword_stagger_left: 6, 10, 14, 18
