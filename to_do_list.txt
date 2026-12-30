@@ -4,6 +4,7 @@ MISSING WEAPON COMBINATIONS:
 - bastard_sword_round_shield_shortbow combo missing.
 
 MINOR VISUAL FIXES:
+- bastard_sword_equip_round_shield animation is missing more frames.
 - bastard_sword_round_shield_stow_shield & bastard_sword_round_shield_equip_shield, need to animate the legs and feet (its sliding).
 - bastard_sword_round_shield: some death animations need to animate the shield so it won't clip with the right arm.
 - round_shield model needs a re-texture, the color palette is off.
