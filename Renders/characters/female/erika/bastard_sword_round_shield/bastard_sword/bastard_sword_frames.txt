@@ -23,7 +23,8 @@ bastard_sword_attack_right_up: 5, 7, 9, 11, 13, 15, 18, 25, 28, 32, 36, 42, 48
 bastard_sword_attack_motion_left_up: 5, 8, 11, 13, 16, 18, 21, 24, 28, 33, 38, 43, 48, 53
 bastard_sword_attack_motion_right_up: 5, 8, 11, 13, 16, 19, 21, 22, 24, 25, 29, 32, 37, 45
 
-bastard_sword_equip_round_shield: 1, 8, 13, 16, 18, 22, 25, 27, 29, 31, 34, 37, 40
+bastard_sword_equip_round_shield: 8, 13, 16, 18, 22, 25, 27, 30, 36, 38, 40
+bastard_sword_stow_round_shield: 40, 38, 36, 30, 27, 25, 22, 18, 16, 13, 8
 
 Godot frames:
 bastard_sword_attack_down: 10 fps
@@ -43,4 +44,5 @@ bastard_sword_stagger: 8 fps
 bastard_sword_walk: 10 fps
 bastard_sword_equip: 10 fps
 bastard_sword_stow: 10 fps
-bastard_sword_equip_round_shield: 13 fps
+bastard_sword_equip_round_shield: 10 fps
+bastard_sword_stow_round_shield: 10 fps
